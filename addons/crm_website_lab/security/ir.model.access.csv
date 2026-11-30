@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+crm_lab_policy_user,crm_lab_policy user,model_crm_lab_policy,crm_website_lab.group_user,1,0,0,0
+crm_lab_policy_manager,crm_lab_policy manager,model_crm_lab_policy,crm_website_lab.group_manager,1,1,1,1
+crm_lab_rfq_user,crm_lab_rfq user,model_crm_lab_rfq,crm_website_lab.group_user,1,1,1,0
+crm_lab_rfq_manager,crm_lab_rfq manager,model_crm_lab_rfq,crm_website_lab.group_manager,1,1,1,0

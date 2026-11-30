@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-28",
+  "project": "04-Alam-CRM-Website-Automation",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 487,
+      "sha256": "64b6f991e7247c0f742e037de7a6b5b0a09943cb89e0ae9174fffef99c2b745a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 317,
+      "sha256": "6aba688207846b67a565fe4047449842b6ee9f61ecfe2a6ca4290f233895c1cd"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 43880,
+      "sha256": "f6c2e871332e4d0139fe7dce41725fb245f0735aa25fd62835de34f057b530a8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2342,
+      "sha256": "b29d4e8c070add594365e8d699259622b617098bfd43980abde1c9edd2f7edda"
+    },
+    {
+      "path": "addons/crm_website_lab/__init__.py",
+      "bytes": 49,
+      "sha256": "a0194ed682ebbbeaf2042a7c4a6c4ad885be67b9249c801a8f0760de453ffde0"
+    },
+    {
+      "path": "addons/crm_website_lab/__manifest__.py",
+      "bytes": 502,
+      "sha256": "4b0abb6496fe33718242e472a8299976b14e19053d160fd85aa2c08ec07ef26f"
+    },
+    {
+      "path": "addons/crm_website_lab/common.py",
+      "bytes": 1833,
+      "sha256": "9276ea7658cd8a0a02b3d4976447fbdec714963cc2d64c4bb41afa893f1d8835"
+    },
+    {
+      "path": "addons/crm_website_lab/controllers/__init__.py",
+      "bytes": 20,
+      "sha256": "3e414d4bfedc775e837d65de4f9a44320664daa3e498b7efa0bca4f35b23e096"
+    },
+    {
+      "path": "addons/crm_website_lab/controllers/main.py",
+      "bytes": 2918,
+      "sha256": "53fb54de73654b6ec8f2271808cbabcf0aad850042636c4b2bd8dd4f0e0887f3"
+    },
+    {
+      "path": "addons/crm_website_lab/data/cron.xml",
+      "bytes": 430,
+      "sha256": "22504d4c0194577504bf2843c51f4b4ea42af1fb05d098f4d11ad4c7c45fdb9d"
+    },
+    {
+      "path": "addons/crm_website_lab/data/templates.xml",
+      "bytes": 3170,
+      "sha256": "c1c953f4ee913e3248a85b110b0e7434e33c1bd567f93337e34b548cd53eb3d1"
+    },
+    {
+      "path": "addons/crm_website_lab/demo/fixtures.xml",
+      "bytes": 1045,
+      "sha256": "e82e78309209f35654b551fce6c8db43bd623d6d5d77180e1ed33a4052dcc873"
+    },
+    {
+      "path": "addons/crm_website_lab/models/__init__.py",
+      "bytes": 26,
+      "sha256": "2c7160cafca973286dc252f27bb176eb0dbe5ee45d4cb87116dac9b296fec0a5"
+    },
+    {
+      "path": "addons/crm_website_lab/models/operations.py",
+      "bytes": 9117,
+      "sha256": "a34143be2f0934dfbcf389b1fae27735feb14c62e689fe1c453e6bfc7bb23fb7"
+    },
+    {
+      "path": "addons/crm_website_lab/security/groups.xml",
+      "bytes": 563,
+      "sha256": "ee25235b2f3e0a8f9370edfe90dfc90bc856d970f7c7b07af5c0189fded3b324"
+    },
+    {
+      "path": "addons/crm_website_lab/security/ir.model.access.csv",
+      "bytes": 466,
+      "sha256": "d622b6e7dabae0df478983bb528ca0887d328ccc067bee8d7fda8e6ba2f4b552"
+    },
+    {
+      "path": "addons/crm_website_lab/security/rules.xml",
+      "bytes": 492,
+      "sha256": "8bbc28f4787bea7592eb515f517a070c6e2693e4abdb50aed527013ac7bbddb5"
+    },
+    {
+      "path": "addons/crm_website_lab/views/lead.xml",
+      "bytes": 474,
+      "sha256": "ead089e5769c4894b0dfbe5a7d69532e8e32b921fef800abf9cc6bf4e99fa7de"
+    },
+    {
+      "path": "addons/crm_website_lab/views/operations.xml",
+      "bytes": 2943,
+      "sha256": "20bcea701617020f6c4bb79a400165579df6bce44c04726c6bc1df3ce594a991"
+    },
+    {
+      "path": "docker/compose.yaml",
+      "bytes": 1374,
+      "sha256": "aad626cc006af036ef80756604f27cd923e79eeff31467904895305e951c9ed8"
+    },
+    {
+      "path": "docker/images.lock.json",
+      "bytes": 340,
+      "sha256": "70c816ea3a9dd663e882a70c7c0bef020a407434d50d22336a911b27d822eb75"
+    },
+    {
+      "path": "docs/FEATURES.md",
+      "bytes": 1878,
+      "sha256": "41746ae38d3aa58da43e2ee5de811b1485b9ea875fca877943245761ec7443b1"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 831,
+      "sha256": "083f33615715caeee1122ee365051cfdaed36e8e233a252db9432b92afd7f88a"
+    },
+    {
+      "path": "scripts/bootstrap.py",
+      "bytes": 1381,
+      "sha256": "d0d51bb80243eecea0ac67807120bb5782e2e8fbaaf1f64712d7cc0a048f056a"
+    },
+    {
+      "path": "scripts/lab.ps1",
+      "bytes": 1274,
+      "sha256": "c7df9fd4a5d560cc6ddb2f2e773b8a842f5bb4cc821525b95c81062e8060bb94"
+    },
+    {
+      "path": "scripts/publication_audit.py",
+      "bytes": 7029,
+      "sha256": "f0166f392e5abfd13f183db6f257e7d64ff2e122d0db12cbf76724246a721c5f"
+    },
+    {
+      "path": "scripts/seed.py",
+      "bytes": 532,
+      "sha256": "3f32f9b1261b224d29a714e5e460b42cb0955236aa003ce226b1c059a7bf33a7"
+    }
+  ],
+  "excluded": [],
+  "symlinks": [],
+  "findings": []
+}

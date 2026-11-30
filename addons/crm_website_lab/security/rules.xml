@@ -1,0 +1,4 @@
+<odoo>
+<record id="crm_lab_policy_company" model="ir.rule"><field name="name">crm_lab_policy company boundary</field><field name="model_id" ref="model_crm_lab_policy"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+<record id="crm_lab_rfq_company" model="ir.rule"><field name="name">crm_lab_rfq company boundary</field><field name="model_id" ref="model_crm_lab_rfq"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+</odoo>
